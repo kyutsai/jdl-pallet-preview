@@ -83,6 +83,26 @@ footer.site{background:#111614;color:#aab5ad;font-size:14px;text-align:center;pa
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}
 .story video{display:block;width:100%;height:auto;border-radius:12px;border:3px solid var(--wood);background:#000}
 @media (max-width:860px){.story{grid-template-columns:minmax(0,1fr)}}
+/* bright + clean restyle 2026-12-20 (Rico: "brighter and cleaner") */
+:root{--bg:#fbfaf6;--line:#e8e3d6}
+h1,h2,h3{text-transform:none;font-weight:500;letter-spacing:0;line-height:1.12;color:var(--green-deep)}
+h3{font-weight:700}
+.brand,.strip .wrap{text-transform:none}.brand{font-weight:600}
+section{padding:72px 0}
+.hero{color:var(--ink);background:linear-gradient(90deg,rgba(251,250,246,.97) 0%,rgba(251,250,246,.9) 42%,rgba(251,250,246,.15) 75%),url(img/hero.jpg) center/cover no-repeat}
+.hero p.lead{color:#3d4650}
+.btn.line{color:var(--green);border-color:var(--green)}.btn.line:hover{background:var(--green);color:#fff}
+.strip{background:var(--wood-soft);color:var(--green-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .wrap{font-weight:500;letter-spacing:.01em}
+.why{background:#fff;color:var(--ink)}.why .eyebrow{color:var(--wood-deep)}.why .lead{color:#3d4650}
+.why .points p{color:var(--soft)}.why .points div{border-top:2px solid var(--wood)}
+.story video{border:1px solid var(--line);box-shadow:0 10px 30px rgba(18,48,31,.12)}
+.card{border:1px solid var(--line);border-top:1px solid var(--line);box-shadow:0 6px 20px rgba(18,48,31,.06)}
+.contact{background:var(--wood-soft);color:var(--ink)}.contact a{color:var(--green)}.contact .eyebrow{color:var(--wood-deep)}
+.contact h2{color:var(--green-deep)}.contact p{color:#3d4650!important}.contact dt{color:var(--soft)}
+form{border:1px solid var(--line);box-shadow:0 10px 30px rgba(18,48,31,.10)}
+footer.site{background:#fff;color:var(--soft);border-top:1px solid var(--line)}
+@media (max-width:860px){.hero{background:linear-gradient(180deg,rgba(251,250,246,.95),rgba(251,250,246,.85)),url(img/hero.jpg) 62% center/cover no-repeat}}
 </style>
 </head>
 <body>
