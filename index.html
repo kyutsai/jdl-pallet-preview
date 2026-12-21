@@ -202,7 +202,7 @@ footer.site{background:#fff;color:var(--soft);border-top:1px solid var(--line)}
 // Quote form. Each request goes two ways: by email through the form service (FORM_KEY is its public access key) and to Telegram through our relay.
 // The request counts as sent if either one gets through. With FORM_KEY empty the page stays a preview and sends nothing.
 (function () {
-  var FORM_ENDPOINT = 'https://api.web3forms.com/submit', FORM_KEY = '1ab2495a-ee7e-4f9a-80ea-d7d1c2447154';
+  var FORM_ENDPOINT = 'https://api.web3forms.com/submit', FORM_KEY = '7d6c4bc8-cbca-4020-8144-17e9c1df85f1';
   var RELAY_ENDPOINT = 'https://jdl-quote-relay.jdl-quote-relay.workers.dev';
   var form = document.getElementById('quote'), status = form.querySelector('.status'), button = form.querySelector('button');
   function say(text, kind) { status.textContent = text; status.className = 'status' + (kind ? ' ' + kind : ''); }
